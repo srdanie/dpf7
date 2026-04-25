@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Digital - ITLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="40" alt="ITLA">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto text-uppercase small align-items-center">
+        <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+          <ul class="dropdown-menu shadow border-0">
+            <li><a class="dropdown-item" href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+            <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li>
+            <li><a class="dropdown-item" href="calidad-gestion.html">Calidad de Gestión</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link text-white" href="oferta-academica.html">Oferta Académica</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" data-bs-toggle="dropdown">Docentes</a>
+          <ul class="dropdown-menu shadow border-0">
+            <li><a class="dropdown-item" href="gestion-docente.html">Gestión Docente</a></li>
+            <li><a class="dropdown-item active" href="cafe-digital.html">Café Digital</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link text-white" href="transparencia.html">Transparencia</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown ms-lg-3">
+          <a class="nav-link dropdown-toggle text-white d-flex align-items-center" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-globe fs-5"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><img src="https://flagcdn.com/w40/do.png" class="rounded-circle" width="20" height="20"> Español</a></li>
+            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><img src="https://flagcdn.com/w40/us.png" class="rounded-circle" width="20" height="20"> English</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-5">
+  <div class="row">
+    <div class="col-lg-8 mx-auto">
+      <h1 class="border-start border-4 border-primary ps-3 fw-bold mb-4">Café Digital ITLA</h1>
+      <div class="card shadow border-0">
+        <div class="card-body p-5 text-center">
+          <i class="bi bi-cup-hot-fill display-1 text-primary"></i>
+          <p class="lead mt-3">Espacio de innovación, networking y aprendizaje donde estudiantes, profesores y profesionales comparten conocimientos sobre tecnología.</p>
+          <hr>
+          <div class="row text-start mt-4">
+            <div class="col-md-6">
+              <h5><i class="bi bi-chat-dots text-primary"></i> ¿Qué ofrecemos?</h5>
+              <ul>
+                <li>Charlas con expertos</li>
+                <li>Talleres prácticos</li>
+                <li>Networking empresarial</li>
+                <li>Coworking digital</li>
+                <li>Mentorías gratuitas</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <div class="alert alert-success">
+                <i class="bi bi-calendar-event me-2"></i>
+                <strong>Próxima sesión:</strong><br>Cada viernes de 4:00 PM a 6:00 PM
+              </div>
+              <div class="alert alert-info">
+                <i class="bi bi-geo-alt me-2"></i>
+                <strong>Ubicación:</strong><br>Auditorio ITLA - Edificio Principal
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion mt-4" id="cafeAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button bg-primary text-white fw-bold" data-bs-toggle="collapse" data-bs-target="#historiaCafe">Café con el Rector (2024 - 2025)</button>
+          </h2>
+          <div id="historiaCafe" class="accordion-collapse collapse show" data-bs-parent="#cafeAccordion">
+            <div class="accordion-body bg-light">Durante octubre 2024 a junio 2025 se realizaron encuentros con estudiantes para conocer opiniones sobre calidad académica, servicios, infraestructura y tecnología. Se realizaron 15 sesiones en distintas carreras del ITLA.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-primary text-white fw-bold" data-bs-toggle="collapse" data-bs-target="#resultados">Resultados de la iniciativa</button>
+          </h2>
+          <div id="resultados" class="accordion-collapse collapse" data-bs-parent="#cafeAccordion">
+            <div class="accordion-body bg-light">Se identificaron fortalezas y áreas de mejora. Se implementaron cambios para mejorar la calidad académica y servicios institucionales.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-primary text-white fw-bold" data-bs-toggle="collapse" data-bs-target="#digital">Café Digital ITLA</button>
+          </h2>
+          <div id="digital" class="accordion-collapse collapse" data-bs-parent="#cafeAccordion">
+            <div class="accordion-body bg-light">Nueva fase del proyecto que incluye estudiantes, docentes y personal administrativo. Objetivo: recoger ideas, proyectos y propuestas de mejora institucional.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-primary text-white fw-bold" data-bs-toggle="collapse" data-bs-target="#plataforma">Plataforma Virtual</button>
+          </h2>
+          <div id="plataforma" class="accordion-collapse collapse" data-bs-parent="#cafeAccordion">
+            <div class="accordion-body bg-light">Los usuarios podrán enviar propuestas sobre:
+              <ul class="mt-2 mb-0">
+                <li>Académico</li>
+                <li>Infraestructura</li>
+                <li>Tecnología</li>
+                <li>Servicios estudiantiles</li>
+                <li>Campus</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-primary text-white fw-bold" data-bs-toggle="collapse" data-bs-target="#beneficios">Beneficios</button>
+          </h2>
+          <div id="beneficios" class="accordion-collapse collapse" data-bs-parent="#cafeAccordion">
+            <div class="accordion-body bg-light">✔ Mejora continua del ITLA<br>✔ Participación activa de la comunidad<br>✔ Impacto institucional positivo</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white-50 pt-5">
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-md-3">
+        <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" class="img-fluid mb-3 w-50">
+        <h6 class="text-white fw-bold border-bottom border-info pb-2 mb-3">CONÓCENOS</h6>
+        <p class="small">El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.</p>
+        <div class="mt-2">
+          <img src="https://itla.edu.do/wp-content/uploads/2026/01/LOGO-ISO-INDOCAL.jpg" alt="Sello ISO INDOCAL" class="img-fluid w-50">
+        </div>
+      </div>
+      <div class="col-md-2">
+        <h6 class="text-white fw-bold border-bottom border-info pb-2 mb-3">CONTÁCTANOS</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="tel:8097384852" class="text-white-50 text-decoration-none"><i class="bi bi-telephone-fill text-warning me-2"></i>Tel: (809)-738-4852</a></li>
+          <li class="mb-2"><a href="tel:8097932557" class="text-white-50 text-decoration-none"><i class="bi bi-telephone-fill text-warning me-2"></i>Tel: (809)-793-2557</a></li>
+          <li class="mb-2"><a href="mailto:info@itla.edu.do" class="text-white-50 text-decoration-none"><i class="bi bi-envelope-fill text-warning me-2"></i>info@itla.edu.do</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-white fw-bold border-bottom border-info pb-2 mb-3">BÚSCANOS</h6>
+        <p class="small"><i class="bi bi-geo-alt-fill text-warning me-2"></i>Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.</p>
+        <a href="https://www.google.com/maps/search/ITLA+Instituto+Tecnologico+Las+Americas+La+Caleta+Boca+Chica" target="_blank" class="btn btn-sm btn-outline-light mt-2"><i class="bi bi-map-fill me-1"></i>Ubicación en Maps</a>
+      </div>
+      <div class="col-md-2">
+        <h6 class="text-white fw-bold border-bottom border-info pb-2 mb-3">INFÓRMATE</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Términos de Uso</a></li>
+          <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Política de Privacidad</a></li>
+          <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2">
+        <h6 class="text-white fw-bold border-bottom border-info pb-2 mb-3">SÍGUENOS</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="https://www.facebook.com/ITLARD/" target="_blank" class="text-white-50 text-decoration-none"><i class="bi bi-facebook me-2"></i>Facebook</a></li>
+          <li class="mb-2"><a href="https://www.youtube.com/@ITLARD" target="_blank" class="text-white-50 text-decoration-none"><i class="bi bi-youtube me-2"></i>YouTube</a></li>
+          <li class="mb-2"><a href="https://x.com/ITLARD" target="_blank" class="text-white-50 text-decoration-none"><i class="bi bi-twitter-x me-2"></i>Twitter</a></li>
+          <li class="mb-2"><a href="https://www.instagram.com/itlard/" target="_blank" class="text-white-50 text-decoration-none"><i class="bi bi-instagram me-2"></i>Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="bg-black text-secondary py-3 text-center small">
+    © 2026 Todos los Derechos Reservados.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
